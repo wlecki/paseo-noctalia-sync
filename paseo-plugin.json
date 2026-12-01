@@ -1,0 +1,13 @@
+{
+  "id": "noctalia-theme",
+  "name": "Noctalia Sync for Paseo",
+  "requirements": {
+    "paseo": ">=0.16.0"
+  },
+  "description": "Makes Paseo follow Noctalia's colors and light or dark mode.",
+  "icon": "assets/icon.png",
+  "media": [
+    "assets/screenshot.png",
+    "assets/screenshot-light.png"
+  ]
+}

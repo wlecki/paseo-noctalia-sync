@@ -1,0 +1,3 @@
+[theme.templates.user.paseo]
+input_path = "$XDG_CONFIG_HOME/noctalia/templates/paseo-palette.json"
+output_path = "$XDG_STATE_HOME/noctalia-paseo/palette.json"
