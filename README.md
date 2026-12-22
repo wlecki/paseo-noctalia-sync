@@ -38,7 +38,8 @@ This replaces the old hook that rewrote plugin code and reloaded Paseo.
 
 The Noctalia template writes the current appearance and colors to
 `${XDG_STATE_HOME:-$HOME/.local/state}/noctalia-paseo/palette.json`. The Paseo
-daemon checks the file and sends the palette to connected clients. Paseo updates
+daemon reads the file at startup and when the first client connects. It checks
+for changes every second while clients are connected. Paseo updates
 the theme as soon as it reads new colors.
 
 Paseo uses the bundled dark palette until the first valid render. While the
@@ -48,7 +49,10 @@ that the daemon uses the same state directory.
 
 ## Development
 
+Use Node.js 24 or later to run the TypeScript tests.
+
 ```sh
 npm ci
 npm run typecheck
+npm test
 ```

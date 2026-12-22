@@ -7,7 +7,7 @@
   "description": "Makes Paseo follow Noctalia's colors and light or dark mode.",
   "icon": "assets/icon.png",
   "media": [
-    "assets/screenshot.png",
-    "assets/screenshot-light.png"
+    "assets/listing-cover.png",
+    "assets/listing-modes.png"
   ]
 }

@@ -2,7 +2,7 @@ import { constants } from "node:fs";
 import { open } from "node:fs/promises";
 import { homedir } from "node:os";
 import { isAbsolute, join } from "node:path";
-import { paletteSchema, type Palette } from "../shared/palette";
+import { paletteSchema, type Palette } from "../shared/palette.ts";
 
 const MAX_PALETTE_BYTES = 4096;
 
